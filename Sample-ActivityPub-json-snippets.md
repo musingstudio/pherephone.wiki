@@ -1,0 +1,44 @@
+## Writefreely new post federationg out to followers
+
+``` json
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "commentsEnabled": "sc:Boolean",
+      "sc": "http://schema.org#"
+    }
+  ],
+  "type": "Create",
+  "id": "http://writefreely.xps/api/posts/3y2vettm5r",
+  "actor": "http://writefreely.xps/api/collections/qwazix",
+  "published": "2019-08-08T16:02:49.613334687Z",
+  "to": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "cc": [
+    "http://floorb.qwazix.com/actor/"
+  ],
+  "object": {
+    "type": "Article",
+    "id": "http://writefreely.xps/api/posts/3y2vettm5r",
+    "published": "2019-08-08T16:02:49.613334687Z",
+    "inReplyTo": null,
+    "url": "http://writefreely.xps/this-is-post-number-3",
+    "attributedTo": "http://writefreely.xps/api/collections/qwazix",
+    "to": [
+      "https://www.w3.org/ns/activitystreams#Public"
+    ],
+    "cc": [
+      "http://floorb.qwazix.com/actor/"
+    ],
+    "name": "This is post number 3",
+    "content": "\\u003cp\\u003epost 3\\u003c/p\\u003e\n",
+    "contentMap": {
+      "en": "\\u003cp\\u003epost 3\\u003c/p\\u003e\n"
+    },
+    "tag": [],
+    "commentsEnabled": false
+  }
+}
+```
