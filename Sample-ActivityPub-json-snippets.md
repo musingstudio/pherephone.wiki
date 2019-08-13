@@ -62,3 +62,15 @@
     "atomUri": "https://mastodon.social/users/qwazix/statuses/102565077202414254/activity"
 }
 ```
+
+## This is what we (pherephone) send out when we want to follow a writefreely instance. It seems to work
+
+``` json
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "actor": "http://floorb.qwazix.com/nuerList",
+  "object": "http://writefreely.xps/api/collections/qwazix",
+  "to": "http://writefreely.xps/api/collections/qwazix",
+  "type": "Follow"
+}
+```
