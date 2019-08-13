@@ -74,3 +74,17 @@
   "type": "Follow"
 }
 ```
+
+which _writefreely_ munches on and spits back like this (I don't know why)
+
+``` json
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams"
+  ],
+  "actor": "http://floorb.qwazix.com/nuerList",
+  "object": "http://writefreely.xps/api/collections/qwazix",
+  "to": "http://writefreely.xps/api/collections/qwazix",
+  "type": "Follow"
+}
+```
