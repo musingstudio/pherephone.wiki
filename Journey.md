@@ -17,4 +17,5 @@
 
 #### How to follow
 
-    curl http://floorb.qwazix.com/nuerList/inbox -X POST -H "Content-Type: application/activity+json; profile=\"https://www.w3.org/ns/activitystreams\"" -H "Accept: application/activity+json" -d '{"@context":["https://www.w3.org/ns/activitystreams"],"actor":"http://floorb.qwazix.com/nuerList","object":"http://writefreely.xps/api/collections/qwazix","to":"http://writefreely.xps/api/collections/qwazix","type":"Follow"}'
+    curl http://floorb.qwazix.com/nuerList/inbox -X POST -H "Content-Type: application/activity+json; profile=\"https://www.w3.org/ns/activitystreams\"" -H "Accept: application/activity+json" -d '{"@context":["https://www.w3.org/ns/activitystreams"],"actor":"http://floorb.qwazix.com/nuerList","object":"http://writefreely.xps/api/collections/qwazix","to":"http://writefreely.xps/api/collections/qwazix","type":"Follow", "id":"http://writefreely.xps/api/thisisafakeid"}'
+
