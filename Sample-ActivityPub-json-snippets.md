@@ -1,4 +1,4 @@
-## Writefreely new post federationg out to followers
+## Writefreely new post federating out to followers
 
 ``` json
 {
@@ -61,6 +61,30 @@
     "object": "https://cybre.space/users/tzo/statuses/102564367759300737",
     "atomUri": "https://mastodon.social/users/qwazix/statuses/102565077202414254/activity"
 }
+```
+
+## Mastodon boost of writefreely post
+``` json
+{
+   "@context" : "https://www.w3.org/ns/activitystreams",
+   "id" : "https://cybre.space/users/qwazix/outbox?page=true",
+   "next" : "https://cybre.space/users/qwazix/outbox?max_id=102683582008851641&page=true",
+   "orderedItems" : [
+      {
+         "actor" : "https://cybre.space/users/qwazix",
+         "atomUri" : "https://cybre.space/users/qwazix/statuses/102687762547102985/activity",
+         "cc" : [
+            "https://mixt.qwazix.com/api/collections/qwazix",
+            "https://cybre.space/users/qwazix/followers"
+         ],
+         "id" : "https://cybre.space/users/qwazix/statuses/102687762547102985/activity",
+         "object" : "https://mixt.qwazix.com/api/posts/ixnx0j5awp",
+         "published" : "2019-08-27T07:28:28Z",
+         "to" : [
+            "https://www.w3.org/ns/activitystreams#Public"
+         ],
+         "type" : "Announce"
+      },
 ```
 
 ## This is what we (pherephone) send out when we want to follow a writefreely instance. It seems to work
