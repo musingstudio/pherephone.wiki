@@ -65,11 +65,6 @@
 
 ## Mastodon boost of writefreely post
 ``` json
-{
-   "@context" : "https://www.w3.org/ns/activitystreams",
-   "id" : "https://cybre.space/users/qwazix/outbox?page=true",
-   "next" : "https://cybre.space/users/qwazix/outbox?max_id=102683582008851641&page=true",
-   "orderedItems" : [
       {
          "actor" : "https://cybre.space/users/qwazix",
          "atomUri" : "https://cybre.space/users/qwazix/statuses/102687762547102985/activity",
