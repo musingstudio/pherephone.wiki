@@ -128,3 +128,20 @@ which _writefreely_ munches on and spits back like this (I don't know why)
   "type": "Follow"
 }
 ```
+
+## Mastodon unfollow
+
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://mastodon.social/users/qwazix#follows/3183749/undo",
+  "type": "Undo",
+  "actor": "https://mastodon.social/users/qwazix",
+  "object": {
+    "id": "https://mastodon.social/9ac14b4d-5c46-4d58-835c-c09af5a9a430",
+    "type": "Follow",
+    "actor": "https://mastodon.social/users/qwazix",
+    "object": "https://floorb.qwazix.com/myAwesomeList1"
+  }
+}
+```
