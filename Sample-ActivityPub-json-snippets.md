@@ -145,3 +145,27 @@ which _writefreely_ munches on and spits back like this (I don't know why)
   }
 }
 ```
+
+## Webfinger response
+
+```
+{
+    "subject": "acct:qwazix@example.com",
+    "aliases": [
+        "https://example.com/qwazix",
+        "https://example.com/qwazix"
+    ],
+    "links": [
+        {
+            "href": "https://example.com/",
+            "type": "text/html",
+            "rel": "https://webfinger.net/rel/profile-page"
+        },
+        {
+            "href": "https://example.com/qwazix",
+            "type": "application/activity+json",
+            "rel": "self"
+        }
+    ]
+}
+```
