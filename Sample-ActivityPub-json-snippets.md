@@ -129,6 +129,18 @@ which _writefreely_ munches on and spits back like this (I don't know why)
 }
 ```
 
+### Mastodon follow
+
+``` json
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://cybre.space/5d17c76b-d31f-4e13-8f23-479a71426135",
+  "type": "Follow",
+  "actor": "https://cybre.space/users/qwazix",
+  "object": "https://floorb.qwazix.com/activityserve_test_actor_2"
+}
+```
+
 ## Mastodon unfollow
 
 ```
